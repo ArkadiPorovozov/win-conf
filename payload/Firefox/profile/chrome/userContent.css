@@ -1,0 +1,27 @@
+/*
+ * Monocraft для всего текста, НЕ ломая иконки.
+ *
+ * Принцип: Monocraft стоит первым в списке. Иконочные шрифты идут
+ * запасными — для обычных букв используется Monocraft, а для глифов,
+ * которых в нём нет (иконки, эмодзи), браузер автоматически берёт
+ * подходящий шрифт из списка. Псевдоэлементы (::before / ::after) вообще
+ * не трогаем, поэтому иконочные шрифты на сайтах остаются как были.
+ *
+ * Удалить этот файл, чтобы вернуть всё как было.
+ */
+
+* {
+  font-family:
+    "Monocraft",
+    /* иконочные шрифты (запасные для глифов) */
+    "Font Awesome 6 Free", "Font Awesome 6 Brands", "Font Awesome 6 Pro",
+    "Font Awesome 5 Free", "Font Awesome 5 Brands", "Font Awesome 5 Pro",
+    "FontAwesome", "Font Awesome",
+    "Material Icons", "Material Icons Outlined", "Material Icons Round",
+    "Material Symbols Outlined", "Material Symbols Rounded",
+    "Bootstrap Icons", "Ionicons", "Glyphicons Halflings", "themify",
+    /* системные символьные / эмодзи-шрифты Windows */
+    "Segoe MDL2 Assets", "Segoe Fluent Icons", "Segoe UI Symbol",
+    "Segoe UI Emoji", "Noto Color Emoji", "Apple Color Emoji",
+    monospace !important;
+}

@@ -1,0 +1,19 @@
+/*
+ * Monocraft для интерфейса Firefox, НЕ ломая иконки.
+ *
+ * Псевдоэлементы (::before / ::after) не трогаем — именно там рисуются
+ * глифы иконок. Кнопки окна (свернуть/развернуть/закрыть) используют
+ * символы Windows-шрифта, поэтому их шрифт явно возвращаем.
+ *
+ * Удалить этот файл, чтобы вернуть всё как было.
+ */
+
+* {
+  font-family: "Monocraft", "Segoe UI Symbol", monospace !important;
+}
+
+/* Кнопки окна: глифы из системного иконочного шрифта Windows */
+.titlebar-button,
+.titlebar-button::before {
+  font-family: "Segoe Fluent Icons", "Segoe MDL2 Assets" !important;
+}

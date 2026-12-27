@@ -1,0 +1,7 @@
+# Adobe Photoshop CS6 (64 Bit) — проприетарные файлы, в публичный репозиторий не входят.
+# Папка должна лежать локально рядом с WinSetup.ps1.
+payload/Adobe/
+
+# локальные резервные копии, которые создаёт WinSetup
+*.backup
+*.winsetup-backup
